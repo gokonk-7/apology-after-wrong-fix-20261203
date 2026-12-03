@@ -2,7 +2,7 @@
 
 - Competition: u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16
 - Repo: https://github.com/gokonk-7/apology-after-wrong-fix-20261203
-- Commit SHA: 6d34d4c969bf2b77323d8c8ec91cc585ec0641d0 (local HEAD == remote HEAD, verified)
+- Commit SHA (entry commit, carries main.py + README.md): 6d34d4c969bf2b77323d8c8ec91cc585ec0641d0 — a follow-up bookkeeping commit records this SHA in BUILD.md; local HEAD == remote HEAD verified after each push.
 - Entry (99 characters, 101 bytes, single line, no trailing newline):
 
 > Sorry — I was so sure I'd fixed it that I already closed the ticket and told your boss it was done.
